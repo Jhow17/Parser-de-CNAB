@@ -5,7 +5,7 @@ import com.agendamento.cnabconverter.models.TipoTransacao;
 import java.time.LocalDate;
 import java.time.LocalTime;
 
-public record TransacoResponse(
+public record TransacaoResponse(
     Long id,
 
     TipoTransacao tipo,

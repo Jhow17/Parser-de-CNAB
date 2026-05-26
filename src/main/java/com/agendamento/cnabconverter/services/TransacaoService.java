@@ -1,4 +1,4 @@
 package com.agendamento.cnabconverter.services;
 
-public class TransacaoServicy {
+public class TransacaoService {
 }
