@@ -8,7 +8,7 @@ import java.time.LocalTime;
 public record TransacaoResponse(
     Long id,
 
-    TipoTransacao tipo,
+    Integer tipo,
 
     LocalDate data,
     String cpf,
